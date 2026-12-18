@@ -1,0 +1,24 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="ParaBank Automation Suite">
+
+    <test name="ParaBank Test Cases">
+
+        <classes>
+
+            <class name="bankautomation.RegistrationTest"/>
+            <class name="bankautomation.LoginTest"/>
+            <class name="bankautomation.AccountOverviewTest"/>
+            <class name="bankautomation.OpenAccountTest"/>
+            <class name="bankautomation.FundTransferTest"/>
+            <class name="bankautomation.BillPaymentTest"/>
+            <class name="bankautomation.SearchTransactionTest"/>
+            <class name="bankautomation.UpdateProfileTest"/>
+            <class name="bankautomation.LogoutTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
